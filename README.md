@@ -45,3 +45,4 @@ The objective of this project is to translate multi-dimensional market and pre-o
 - `02_platforms_editions_segments.png` — Screenshot of Dashboard 2.
 - `03_channels_retailers_campaigns.png` — Screenshot of Dashboard 3.
 - `README.md` — Project documentation.
+📄 **[Read the Full Analytical Report](REPORT.md)**
